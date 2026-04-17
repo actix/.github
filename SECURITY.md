@@ -32,6 +32,11 @@ Include as much of the following as you can:
 
 If you're not sure whether something is a security issue, report it anyway and mark it as uncertain.
 
+Fully AI-generated, low-quality, or spammy reports are not accepted. Reports must reflect a
+real investigation, include repository-specific details, and provide a credible reproduction or
+impact assessment. Sending AI slop or repeatedly submitting low-quality reports may result in a
+ban from the organization.
+
 ## Disclosure Process
 
 After receiving a report, maintainers will make a best effort to:
